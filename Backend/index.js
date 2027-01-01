@@ -10,7 +10,14 @@ dotenv.config();
 
 const app = express();
 
-app.use(cors());
+app.use(
+  cors({
+    origin: [
+      "http://localhost:5173",
+      "https://bookstoreapp-frontend-vhah.onrender.com",
+    ],
+  })
+);
 app.use(express.json());
 
 const PORT = process.env.PORT || 4000;
@@ -23,6 +30,7 @@ const connectDB = async () => {
         console.log("Connected to mongoDB");
     } catch (error) {
         console.log("Error: ", error.message);
+        process.exit(1);
     }
 };
 connectDB();
