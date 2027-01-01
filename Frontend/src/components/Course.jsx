@@ -7,7 +7,7 @@ function Course() {
   useEffect(() => {
     const getBook = async () => {
       try {
-        const res = await axios.get("https://bookstoreapp-backend-shei.onrender.com/book");
+        const res = await axios.get("https://bookstoreapp-backend-49hh.onrender.com/book");
         console.log(res.data);
         setBook(res.data);
       } catch (error) {
