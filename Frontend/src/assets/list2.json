@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "The Little Lantern",
+    "title": "A gentle bedtime story about a lantern that helps lost animals find their way home through the forest.",
+    "price": 0,
+    "category": "Free",
+    "image": "/images/little-lantern.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Learn Guitar in 30 Days",
+    "title": "Simple chords, strumming patterns and ten easy songs to get you playing from the very first week.",
+    "price": 100,
+    "category": "Music",
+    "image": "/images/guitar-30-days.jpg"
+  },
+  {
+    "id": 3,
+    "name": "The Village Clockmaker",
+    "title": "A short story about a clockmaker who discovers that every clock in his village is running one hour late.",
+    "price": 0,
+    "category": "Free",
+    "image": "/images/village-clockmaker.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Rivers of the Night",
+    "title": "A mystery for young readers about two friends who follow strange lights along a quiet river.",
+    "price": 0,
+    "category": "Free",
+    "image": "/images/rivers-of-the-night.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Everyday Indian Cooking",
+    "title": "Over 80 easy home recipes, from quick breakfasts to festive dinners, with clear steps and ingredient lists.",
+    "price": 200,
+    "category": "Food",
+    "image": "/images/indian-cooking.jpg"
+  },
+  {
+    "id": 6,
+    "name": "The Paper Boat",
+    "title": "A warm tale of a child, a rainy day and a paper boat that travels farther than anyone expected.",
+    "price": 0,
+    "category": "Free",
+    "image": "/images/paper-boat.jpg"
+  },
+  {
+    "id": 7,
+    "name": "The Mountain Postman",
+    "title": "Follow a postman who delivers letters across snowy hills and learns the story behind every address.",
+    "price": 0,
+    "category": "Free",
+    "image": "/images/mountain-postman.jpg"
+  },
+  {
+    "id": 8,
+    "name": "The Last Over",
+    "title": "A small-town cricket team, one final match and the lessons about teamwork that decide the result.",
+    "price": 0,
+    "category": "Free",
+    "image": "/images/last-over.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Fit for the Field",
+    "title": "Training plans, warm-ups and recovery tips for school and college athletes of any sport.",
+    "price": 150,
+    "category": "Sports",
+    "image": "/images/fit-for-the-field.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Laugh Out Loud",
+    "title": "A collection of funny short stories and sketches that turn everyday mix-ups into big laughs.",
+    "price": 120,
+    "category": "Comedy",
+    "image": "/images/laugh-out-loud.jpg"
+  },
+  {
+    "id": 11,
+    "name": "The Garden of Small Wonders",
+    "title": "A calm, illustrated story about a girl who finds something new to love in her garden every morning.",
+    "price": 0,
+    "category": "Free",
+    "image": "/images/garden-small-wonders.jpg"
+  }
+]
